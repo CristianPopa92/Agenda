@@ -1,0 +1,4 @@
+#pragma once
+#include "GLOBAL_CONSTANT.h"
+
+const GLOBAL_CONSTANT GLOBAL_CONSTANT_CONFIG;

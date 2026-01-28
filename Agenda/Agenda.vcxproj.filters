@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\agenda">
+      <UniqueIdentifier>{3bea1db0-b54e-4833-89ac-dda199546085}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\contact_data">
+      <UniqueIdentifier>{bd514c65-fdbd-4868-9c93-5b472b8f3b84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\contacts">
+      <UniqueIdentifier>{c649ff25-203a-4393-8e97-0bb0a6b8eea5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\printers">
+      <UniqueIdentifier>{54797ea3-2ece-4ebb-aac0-7a4aaab52c80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\agenda">
+      <UniqueIdentifier>{13bdda74-99b4-426c-831a-4f465407fc75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\contact_data">
+      <UniqueIdentifier>{531cb00a-150f-41d8-81ad-593768ec3221}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\contacts">
+      <UniqueIdentifier>{3b13a0c5-b276-4853-9377-adf81203ca4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\printers">
+      <UniqueIdentifier>{6267d0d5-43d1-439f-a704-e9c1c36ceddc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\controllers">
+      <UniqueIdentifier>{95729c41-48e7-41b2-b25a-8006baeb1aae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\controllers">
+      <UniqueIdentifier>{fe6528bf-2461-4481-8ca4-fccb63c6a918}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\validators">
+      <UniqueIdentifier>{264a2a4a-f047-4ef2-8a03-13f9996e1df3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\validators">
+      <UniqueIdentifier>{67a6763d-44c6-48df-91c5-78c7bfc4a505}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\search_engines">
+      <UniqueIdentifier>{a4d7f68a-e7d1-449d-ac16-d7d72fea4fb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\search_engine">
+      <UniqueIdentifier>{6d46d084-231b-4875-bf96-bbe6d88eebd0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SerializeEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DeserializeEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LineDiscarder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CommandReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Command.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StringComparator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TextInputFormatter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TextConverter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TextInputReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AgendaBase.cpp">
+      <Filter>Source Files\agenda</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyAgenda.cpp">
+      <Filter>Source Files\agenda</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyEmployeeAgenda.cpp">
+      <Filter>Source Files\agenda</Filter>
+    </ClCompile>
+    <ClCompile Include="IndividualAgenda.cpp">
+      <Filter>Source Files\agenda</Filter>
+    </ClCompile>
+    <ClCompile Include="CombinedAgenda.cpp">
+      <Filter>Source Files\agenda</Filter>
+    </ClCompile>
+    <ClCompile Include="IndividualNameFields.cpp">
+      <Filter>Source Files\contact_data</Filter>
+    </ClCompile>
+    <ClCompile Include="JobDescription.cpp">
+      <Filter>Source Files\contact_data</Filter>
+    </ClCompile>
+    <ClCompile Include="Contact.cpp">
+      <Filter>Source Files\contacts</Filter>
+    </ClCompile>
+    <ClCompile Include="IndividualContact.cpp">
+      <Filter>Source Files\contacts</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyContact.cpp">
+      <Filter>Source Files\contacts</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyEmployeeContact.cpp">
+      <Filter>Source Files\contacts</Filter>
+    </ClCompile>
+    <ClCompile Include="AgendaIndexPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleCompanyAgendaContactsPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleCompanyEmployeeAgendaContactsPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleContactPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleIndividualAgendaContactsPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsoleNotificationPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="LetterHeadingPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuPrinter.cpp">
+      <Filter>Source Files\printers</Filter>
+    </ClCompile>
+    <ClCompile Include="ApplicationController.cpp">
+      <Filter>Source Files\controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyAgendaController.cpp">
+      <Filter>Source Files\controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyEmployeeAgendaController.cpp">
+      <Filter>Source Files\controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="IndividualAgendaController.cpp">
+      <Filter>Source Files\controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="CharacterValidator.cpp">
+      <Filter>Source Files\validators</Filter>
+    </ClCompile>
+    <ClCompile Include="CommandValidator.cpp">
+      <Filter>Source Files\validators</Filter>
+    </ClCompile>
+    <ClCompile Include="ContactValidator.cpp">
+      <Filter>Source Files\validators</Filter>
+    </ClCompile>
+    <ClCompile Include="IndexValidator.cpp">
+      <Filter>Source Files\validators</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyContactSearchEngine.cpp">
+      <Filter>Source Files\search_engine</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyEmployeeContactSearchEngine.cpp">
+      <Filter>Source Files\search_engine</Filter>
+    </ClCompile>
+    <ClCompile Include="IndividualContactSearchEngine.cpp">
+      <Filter>Source Files\search_engine</Filter>
+    </ClCompile>
+    <ClCompile Include="CompanyNameFields.cpp">
+      <Filter>Source Files\contact_data</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="SerializeEngine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DeserializeEngine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CommandReader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Command.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StringComparator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TextInputFormatter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TextConverter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TextInputReader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LineDiscarder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Globals.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GLOBAL_CONSTANT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Contact.h">
+      <Filter>Header Files\contacts</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyContact.h">
+      <Filter>Header Files\contacts</Filter>
+    </ClInclude>
+    <ClInclude Include="IndividualContact.h">
+      <Filter>Header Files\contacts</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyEmployeeContact.h">
+      <Filter>Header Files\contacts</Filter>
+    </ClInclude>
+    <ClInclude Include="AgendaBase.h">
+      <Filter>Header Files\agenda</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyAgenda.h">
+      <Filter>Header Files\agenda</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyEmployeeAgenda.h">
+      <Filter>Header Files\agenda</Filter>
+    </ClInclude>
+    <ClInclude Include="IndividualAgenda.h">
+      <Filter>Header Files\agenda</Filter>
+    </ClInclude>
+    <ClInclude Include="IndividualNameFields.h">
+      <Filter>Header Files\contact_data</Filter>
+    </ClInclude>
+    <ClInclude Include="JobDescription.h">
+      <Filter>Header Files\contact_data</Filter>
+    </ClInclude>
+    <ClInclude Include="AgendaIndexPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleContactPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="LetterHeadingPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleNotificationPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleCompanyAgendaContactsPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleCompanyEmployeeAgendaContactsPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleIndividualAgendaContactsPrinter.h">
+      <Filter>Header Files\printers</Filter>
+    </ClInclude>
+    <ClInclude Include="CombinedAgenda.h">
+      <Filter>Header Files\agenda</Filter>
+    </ClInclude>
+    <ClInclude Include="ApplicationController.h">
+      <Filter>Header Files\controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyAgendaController.h">
+      <Filter>Header Files\controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyEmployeeAgendaController.h">
+      <Filter>Header Files\controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="IndividualAgendaController.h">
+      <Filter>Header Files\controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterValidator.h">
+      <Filter>Header Files\validators</Filter>
+    </ClInclude>
+    <ClInclude Include="CommandValidator.h">
+      <Filter>Header Files\validators</Filter>
+    </ClInclude>
+    <ClInclude Include="ContactValidator.h">
+      <Filter>Header Files\validators</Filter>
+    </ClInclude>
+    <ClInclude Include="IndexValidator.h">
+      <Filter>Header Files\validators</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyContactSearchEngine.h">
+      <Filter>Header Files\search_engines</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyEmployeeContactSearchEngine.h">
+      <Filter>Header Files\search_engines</Filter>
+    </ClInclude>
+    <ClInclude Include="IndividualContactSearchEngine.h">
+      <Filter>Header Files\search_engines</Filter>
+    </ClInclude>
+    <ClInclude Include="CompanyNameFields.h">
+      <Filter>Header Files\contact_data</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

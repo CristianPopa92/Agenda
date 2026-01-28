@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ca62be9f-6f0f-4285-88d6-dafde68155dd}</ProjectGuid>
+    <RootNamespace>Curs13AgendaPolimorfismDominanta</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Agenda</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AgendaBase.cpp" />
+    <ClCompile Include="AgendaIndexPrinter.cpp" />
+    <ClCompile Include="ApplicationController.cpp" />
+    <ClCompile Include="CharacterValidator.cpp" />
+    <ClCompile Include="CombinedAgenda.cpp" />
+    <ClCompile Include="Command.cpp" />
+    <ClCompile Include="CommandReader.cpp" />
+    <ClCompile Include="CommandValidator.cpp" />
+    <ClCompile Include="CompanyAgenda.cpp" />
+    <ClCompile Include="CompanyAgendaController.cpp" />
+    <ClCompile Include="CompanyContact.cpp" />
+    <ClCompile Include="CompanyContactSearchEngine.cpp" />
+    <ClCompile Include="CompanyEmployeeAgenda.cpp" />
+    <ClCompile Include="CompanyEmployeeAgendaController.cpp" />
+    <ClCompile Include="CompanyEmployeeContact.cpp" />
+    <ClCompile Include="CompanyEmployeeContactSearchEngine.cpp" />
+    <ClCompile Include="CompanyNameFields.cpp" />
+    <ClCompile Include="ConsoleCompanyAgendaContactsPrinter.cpp" />
+    <ClCompile Include="ConsoleCompanyEmployeeAgendaContactsPrinter.cpp" />
+    <ClCompile Include="ConsoleContactPrinter.cpp" />
+    <ClCompile Include="ConsoleIndividualAgendaContactsPrinter.cpp" />
+    <ClCompile Include="ConsoleNotificationPrinter.cpp" />
+    <ClCompile Include="Contact.cpp" />
+    <ClCompile Include="ContactValidator.cpp" />
+    <ClCompile Include="DeserializeEngine.cpp" />
+    <ClCompile Include="IndexValidator.cpp" />
+    <ClCompile Include="IndividualAgenda.cpp" />
+    <ClCompile Include="IndividualAgendaController.cpp" />
+    <ClCompile Include="IndividualContact.cpp" />
+    <ClCompile Include="IndividualContactSearchEngine.cpp" />
+    <ClCompile Include="IndividualNameFields.cpp" />
+    <ClCompile Include="JobDescription.cpp" />
+    <ClCompile Include="LetterHeadingPrinter.cpp" />
+    <ClCompile Include="LineDiscarder.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="MenuPrinter.cpp" />
+    <ClCompile Include="SerializeEngine.cpp" />
+    <ClCompile Include="StringComparator.cpp" />
+    <ClCompile Include="TextConverter.cpp" />
+    <ClCompile Include="TextInputFormatter.cpp" />
+    <ClCompile Include="TextInputReader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AgendaBase.h" />
+    <ClInclude Include="AgendaIndexPrinter.h" />
+    <ClInclude Include="ApplicationController.h" />
+    <ClInclude Include="CharacterValidator.h" />
+    <ClInclude Include="Command.h" />
+    <ClInclude Include="CommandReader.h" />
+    <ClInclude Include="CommandValidator.h" />
+    <ClInclude Include="CompanyAgenda.h" />
+    <ClInclude Include="CompanyAgendaController.h" />
+    <ClInclude Include="CompanyContact.h" />
+    <ClInclude Include="CompanyContactSearchEngine.h" />
+    <ClInclude Include="CompanyEmployeeAgenda.h" />
+    <ClInclude Include="CompanyEmployeeAgendaController.h" />
+    <ClInclude Include="CompanyEmployeeContact.h" />
+    <ClInclude Include="CompanyEmployeeContactSearchEngine.h" />
+    <ClInclude Include="CompanyNameFields.h" />
+    <ClInclude Include="ConsoleCompanyAgendaContactsPrinter.h" />
+    <ClInclude Include="ConsoleCompanyEmployeeAgendaContactsPrinter.h" />
+    <ClInclude Include="ConsoleContactPrinter.h" />
+    <ClInclude Include="ConsoleIndividualAgendaContactsPrinter.h" />
+    <ClInclude Include="ConsoleNotificationPrinter.h" />
+    <ClInclude Include="Contact.h" />
+    <ClInclude Include="ContactValidator.h" />
+    <ClInclude Include="DeserializeEngine.h" />
+    <ClInclude Include="Globals.h" />
+    <ClInclude Include="GLOBAL_CONSTANT.h" />
+    <ClInclude Include="IndexValidator.h" />
+    <ClInclude Include="IndividualAgenda.h" />
+    <ClInclude Include="IndividualAgendaController.h" />
+    <ClInclude Include="IndividualContact.h" />
+    <ClInclude Include="IndividualContactSearchEngine.h" />
+    <ClInclude Include="IndividualNameFields.h" />
+    <ClInclude Include="JobDescription.h" />
+    <ClInclude Include="LetterHeadingPrinter.h" />
+    <ClInclude Include="LineDiscarder.h" />
+    <ClInclude Include="MenuPrinter.h" />
+    <ClInclude Include="CombinedAgenda.h" />
+    <ClInclude Include="SerializeEngine.h" />
+    <ClInclude Include="StringComparator.h" />
+    <ClInclude Include="TextConverter.h" />
+    <ClInclude Include="TextInputFormatter.h" />
+    <ClInclude Include="TextInputReader.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
